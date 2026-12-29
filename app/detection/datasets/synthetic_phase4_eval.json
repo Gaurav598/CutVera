@@ -1,0 +1,825 @@
+{
+  "dataset_id": "synthetic_phase4_v1",
+  "dataset_version": 1,
+  "description": "Deterministic synthetic evaluation suite covering 13 edge cases (NOT real-world gameplay metrics).",
+  "is_synthetic": true,
+  "provenance": "synthetic_phase4_fixture",
+  "cases": [
+    {
+      "case_id": "s01_loud_no_meaning",
+      "scenario": "high_audio_energy_no_meaningful_event",
+      "duration_sec": 40.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "general",
+      "audio_track_kind": "mixed",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 2.0,
+          "end_sec": 8.0,
+          "text": "Okay just walking down the street right now."
+        },
+        {
+          "id": "s2",
+          "start_sec": 18.0,
+          "end_sec": 22.0,
+          "text": "Hmm let me check the map settings."
+        },
+        {
+          "id": "s3",
+          "start_sec": 28.0,
+          "end_sec": 36.0,
+          "text": "Heading back toward the main road."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 2.0,
+          "end_sec": 8.0
+        },
+        {
+          "start_sec": 18.0,
+          "end_sec": 22.0
+        },
+        {
+          "start_sec": 28.0,
+          "end_sec": 36.0
+        }
+      ],
+      "audio_anomalies": [
+        {
+          "start_sec": 18.5,
+          "end_sec": 20.5,
+          "delta_db": 18.0
+        }
+      ],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l1",
+          "start_sec": 15.0,
+          "end_sec": 26.0,
+          "label": "not_interesting",
+          "category": "noise",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s02_quiet_meaningful",
+      "scenario": "quiet_but_meaningful_verbal_moment",
+      "duration_sec": 45.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "general",
+      "audio_track_kind": "mic_only",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 4.0,
+          "end_sec": 12.0,
+          "text": "We have been planning this carefully for twenty minutes."
+        },
+        {
+          "id": "s2",
+          "start_sec": 18.0,
+          "end_sec": 24.0,
+          "text": "We finally did it on the first try."
+        },
+        {
+          "id": "s3",
+          "start_sec": 28.0,
+          "end_sec": 38.0,
+          "text": "That patience paid off completely."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 4.0,
+          "end_sec": 12.0
+        },
+        {
+          "start_sec": 18.0,
+          "end_sec": 24.0
+        },
+        {
+          "start_sec": 28.0,
+          "end_sec": 38.0
+        }
+      ],
+      "audio_anomalies": [],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l2",
+          "start_sec": 8.0,
+          "end_sec": 34.0,
+          "label": "interesting",
+          "category": "achievement_success",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s03_strong_cue_context",
+      "scenario": "strong_event_phrase_with_context",
+      "duration_sec": 50.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "gta_vi",
+      "audio_track_kind": "mic_only",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 5.0,
+          "end_sec": 14.0,
+          "text": "Almost at the bridge, keep driving steady."
+        },
+        {
+          "id": "s2",
+          "start_sec": 19.0,
+          "end_sec": 23.0,
+          "text": "No way! He came out of nowhere and crashed into us!"
+        },
+        {
+          "id": "s3",
+          "start_sec": 27.0,
+          "end_sec": 36.0,
+          "text": "How did we even survive that turn?"
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 5.0,
+          "end_sec": 14.0
+        },
+        {
+          "start_sec": 19.0,
+          "end_sec": 23.0
+        },
+        {
+          "start_sec": 27.0,
+          "end_sec": 36.0
+        }
+      ],
+      "audio_anomalies": [
+        {
+          "start_sec": 19.2,
+          "end_sec": 21.8,
+          "delta_db": 15.0
+        }
+      ],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l3",
+          "start_sec": 8.0,
+          "end_sec": 32.0,
+          "label": "interesting",
+          "category": "surprise",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s04_repeated_phrase",
+      "scenario": "repeated_phrase_emphasis",
+      "duration_sec": 40.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "gta_vi",
+      "audio_track_kind": "mic_only",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 3.0,
+          "end_sec": 10.0,
+          "text": "Wait the door is opening slowly."
+        },
+        {
+          "id": "s2",
+          "start_sec": 16.0,
+          "end_sec": 22.0,
+          "text": "Run run run run right now!"
+        },
+        {
+          "id": "s3",
+          "start_sec": 26.0,
+          "end_sec": 34.0,
+          "text": "We barely made it around the corner."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 3.0,
+          "end_sec": 10.0
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 22.0
+        },
+        {
+          "start_sec": 26.0,
+          "end_sec": 34.0
+        }
+      ],
+      "audio_anomalies": [
+        {
+          "start_sec": 16.5,
+          "end_sec": 19.5,
+          "delta_db": 13.0
+        }
+      ],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l4",
+          "start_sec": 6.0,
+          "end_sec": 30.0,
+          "label": "interesting",
+          "category": "dangerous_situation",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s05_speech_no_reaction",
+      "scenario": "speech_without_reaction",
+      "duration_sec": 40.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "general",
+      "audio_track_kind": "mixed",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 2.0,
+          "end_sec": 14.0,
+          "text": "Today we are organizing project folders and checking audio levels."
+        },
+        {
+          "id": "s2",
+          "start_sec": 16.0,
+          "end_sec": 30.0,
+          "text": "Everything looks normal and steady with no issues found."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 2.0,
+          "end_sec": 14.0
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 30.0
+        }
+      ],
+      "audio_anomalies": [],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l5",
+          "start_sec": 0.0,
+          "end_sec": 40.0,
+          "label": "not_interesting",
+          "category": "routine",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s06_game_audio_spike",
+      "scenario": "background_game_audio_spike",
+      "duration_sec": 40.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "gta_vi",
+      "audio_track_kind": "mixed",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 3.0,
+          "end_sec": 12.0,
+          "text": "Just parking near the alley for a second."
+        },
+        {
+          "id": "s2",
+          "start_sec": 20.0,
+          "end_sec": 26.0,
+          "text": "Anyway as I was saying earlier."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 3.0,
+          "end_sec": 12.0
+        },
+        {
+          "start_sec": 20.0,
+          "end_sec": 26.0
+        }
+      ],
+      "audio_anomalies": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "delta_db": 20.0,
+          "vad_speech_ratio": 0.1
+        }
+      ],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l6",
+          "start_sec": 10.0,
+          "end_sec": 22.0,
+          "label": "not_interesting",
+          "category": "game_sfx",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s07_long_silence",
+      "scenario": "long_silence",
+      "duration_sec": 60.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "general",
+      "audio_track_kind": "mixed",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [],
+      "words": [],
+      "vad_regions": [],
+      "audio_anomalies": [],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l7",
+          "start_sec": 0.0,
+          "end_sec": 60.0,
+          "label": "not_interesting",
+          "category": "silence",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s08_multiple_nearby_distinct",
+      "scenario": "multiple_nearby_distinct_events",
+      "duration_sec": 90.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "gta_vi",
+      "audio_track_kind": "mic_only",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 4.0,
+          "end_sec": 11.0,
+          "text": "Entering the tunnel now."
+        },
+        {
+          "id": "s2",
+          "start_sec": 16.0,
+          "end_sec": 21.0,
+          "text": "That was hilarious! Physics broke completely!"
+        },
+        {
+          "id": "s3",
+          "start_sec": 24.0,
+          "end_sec": 32.0,
+          "text": "Alright recovering back to the highway."
+        },
+        {
+          "id": "s4",
+          "start_sec": 55.0,
+          "end_sec": 60.0,
+          "text": "Heist complete! Clean getaway!"
+        },
+        {
+          "id": "s5",
+          "start_sec": 63.0,
+          "end_sec": 74.0,
+          "text": "Best run of the evening."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 4.0,
+          "end_sec": 11.0
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 21.0
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 32.0
+        },
+        {
+          "start_sec": 55.0,
+          "end_sec": 60.0
+        },
+        {
+          "start_sec": 63.0,
+          "end_sec": 74.0
+        }
+      ],
+      "audio_anomalies": [
+        {
+          "start_sec": 16.5,
+          "end_sec": 18.5,
+          "delta_db": 14.0
+        },
+        {
+          "start_sec": 55.5,
+          "end_sec": 57.5,
+          "delta_db": 15.0
+        }
+      ],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l8a",
+          "start_sec": 8.0,
+          "end_sec": 29.0,
+          "label": "interesting",
+          "category": "funny_reaction",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        },
+        {
+          "interval_id": "l8b",
+          "start_sec": 44.0,
+          "end_sec": 68.0,
+          "label": "interesting",
+          "category": "achievement_success",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s09_overlapping_evidence",
+      "scenario": "overlapping_evidence_single_event",
+      "duration_sec": 50.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "gta_vi",
+      "audio_track_kind": "mic_only",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 6.0,
+          "end_sec": 14.0,
+          "text": "We have one shot left at the jump."
+        },
+        {
+          "id": "s2",
+          "start_sec": 20.0,
+          "end_sec": 24.0,
+          "text": "Nailed that jump! Clip that!"
+        },
+        {
+          "id": "s3",
+          "start_sec": 28.0,
+          "end_sec": 38.0,
+          "text": "I can't believe that actually landed clean."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 6.0,
+          "end_sec": 14.0
+        },
+        {
+          "start_sec": 20.0,
+          "end_sec": 24.0
+        },
+        {
+          "start_sec": 28.0,
+          "end_sec": 38.0
+        }
+      ],
+      "audio_anomalies": [
+        {
+          "start_sec": 20.2,
+          "end_sec": 22.8,
+          "delta_db": 16.0
+        }
+      ],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l9",
+          "start_sec": 10.0,
+          "end_sec": 32.0,
+          "label": "interesting",
+          "category": "achievement_success",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s10_duplicate_detections",
+      "scenario": "duplicate_detections_suppression",
+      "duration_sec": 50.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "gta_vi",
+      "audio_track_kind": "mic_only",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 5.0,
+          "end_sec": 14.0,
+          "text": "Careful around the police barricade."
+        },
+        {
+          "id": "s2",
+          "start_sec": 20.0,
+          "end_sec": 22.5,
+          "text": "No way!"
+        },
+        {
+          "id": "s3",
+          "start_sec": 23.0,
+          "end_sec": 25.5,
+          "text": "Are you kidding me! Police peeche!"
+        },
+        {
+          "id": "s4",
+          "start_sec": 29.0,
+          "end_sec": 39.0,
+          "text": "We need a shortcut right now."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 5.0,
+          "end_sec": 14.0
+        },
+        {
+          "start_sec": 20.0,
+          "end_sec": 25.5
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 39.0
+        }
+      ],
+      "audio_anomalies": [
+        {
+          "start_sec": 20.5,
+          "end_sec": 24.5,
+          "delta_db": 15.0
+        }
+      ],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l10",
+          "start_sec": 10.0,
+          "end_sec": 34.0,
+          "label": "interesting",
+          "category": "surprise",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s11_missing_transcript_words",
+      "scenario": "missing_transcript_words",
+      "duration_sec": 40.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "general",
+      "audio_track_kind": "mixed",
+      "detected_language": "en",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 10.0,
+          "end_sec": 18.0
+        }
+      ],
+      "audio_anomalies": [],
+      "audio_available": false,
+      "labels": [
+        {
+          "interval_id": "l11",
+          "start_sec": 10.0,
+          "end_sec": 20.0,
+          "label": "insufficient_evidence",
+          "category": "missing",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s12_low_confidence_asr",
+      "scenario": "low_confidence_transcription",
+      "duration_sec": 45.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "general",
+      "audio_track_kind": "mixed",
+      "detected_language": "en",
+      "tx_validation_status": "review_required",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.35,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 4.0,
+          "end_sec": 12.0,
+          "text": "Unclear mumbling setup."
+        },
+        {
+          "id": "s2",
+          "start_sec": 18.0,
+          "end_sec": 22.0,
+          "text": "No way garbled output."
+        },
+        {
+          "id": "s3",
+          "start_sec": 27.0,
+          "end_sec": 36.0,
+          "text": "Static noise trailing off."
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 4.0,
+          "end_sec": 12.0
+        },
+        {
+          "start_sec": 18.0,
+          "end_sec": 22.0
+        },
+        {
+          "start_sec": 27.0,
+          "end_sec": 36.0
+        }
+      ],
+      "audio_anomalies": [],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l12",
+          "start_sec": 10.0,
+          "end_sec": 32.0,
+          "label": "borderline",
+          "category": "low_conf",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    },
+    {
+      "case_id": "s13_hinglish_mixed_script",
+      "scenario": "hinglish_and_mixed_script_text",
+      "duration_sec": 50.0,
+      "media_id": null,
+      "transcript_id": null,
+      "rule_pack": "gta_vi",
+      "audio_track_kind": "mic_only",
+      "detected_language": "hi",
+      "tx_validation_status": "ok",
+      "tx_script_review_required": false,
+      "mean_word_probability": 0.92,
+      "segments": [
+        {
+          "id": "s1",
+          "start_sec": 5.0,
+          "end_sec": 14.0,
+          "text": "Chalo bridge ke paas chalte hain."
+        },
+        {
+          "id": "s2",
+          "start_sec": 19.0,
+          "end_sec": 24.0,
+          "text": "Bhai yeh kya tha! Police peeche pad gayi गाड़ी ठुक गई!"
+        },
+        {
+          "id": "s3",
+          "start_sec": 28.0,
+          "end_sec": 39.0,
+          "text": "Bhaag lo jaldi se bach gaye!"
+        }
+      ],
+      "words": [],
+      "vad_regions": [
+        {
+          "start_sec": 5.0,
+          "end_sec": 14.0
+        },
+        {
+          "start_sec": 19.0,
+          "end_sec": 24.0
+        },
+        {
+          "start_sec": 28.0,
+          "end_sec": 39.0
+        }
+      ],
+      "audio_anomalies": [
+        {
+          "start_sec": 19.2,
+          "end_sec": 22.5,
+          "delta_db": 14.5
+        }
+      ],
+      "audio_available": true,
+      "labels": [
+        {
+          "interval_id": "l13",
+          "start_sec": 10.0,
+          "end_sec": 33.0,
+          "label": "interesting",
+          "category": "dangerous_situation",
+          "annotator": "anonymous_synthetic",
+          "notes": ""
+        }
+      ],
+      "provenance": "synthetic_phase4_fixture"
+    }
+  ]
+}

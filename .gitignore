@@ -1,0 +1,114 @@
+# CutVera .gitignore
+
+# === Secrets & Credentials (NEVER commit) ===
+.env
+.env.*
+!.env.example
+*client_secret*.json
+*client_secrets*.json
+*credentials*.json
+*token*.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+
+# === Local Machine Configuration ===
+config.toml
+config.local.toml
+
+# === Runtime Data, Databases, Logs & Local ML Models ===
+/data/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.jsonl
+*.onnx
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+
+# === Local Recordings, Media & Generated Outputs ===
+# Note: Do NOT ignore *.ts (TypeScript source files).
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.flv
+*.m4v
+*.wmv
+*.m4s
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.m4a
+*.opus
+*.part
+*.tmp
+*.bak
+
+# === Archives ===
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.rar
+
+# === Python ===
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# === Node / Frontend ===
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+
+# === Editors & OS ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db

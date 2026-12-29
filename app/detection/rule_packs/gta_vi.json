@@ -1,0 +1,113 @@
+{
+  "pack_id": "gta_vi",
+  "version": "1.0.0",
+  "content_type": "gta_gaming_commentary",
+  "description": "Optional configurable GTA/open-world gaming commentary cue pack (original generic concepts; English, Roman Hinglish, Devanagari).",
+  "limitations": [
+    "Performs ZERO visual recognition of GTA VI gameplay, vehicles, police stars, HUD, or explosions.",
+    "NOT validated against real GTA VI gameplay recordings — requires labeled user-owned footage before accuracy claims.",
+    "Rule matches reflect transcript commentary patterns only, not proof that an in-game event occurred."
+  ],
+  "rules": [
+    {
+      "rule_id": "gta_unexpected_01",
+      "category": "unexpected_event",
+      "language": "any",
+      "phrases": ["out of nowhere", "came out of nowhere", "where did he come from", "plot twist", "achanak se", "अचानक"],
+      "exclusions": ["in the trailer", "expected that"],
+      "weight": 0.74,
+      "is_weak": false,
+      "description": "Verbal reaction to an unexpected gameplay event."
+    },
+    {
+      "rule_id": "gta_funny_01",
+      "category": "funny_reaction",
+      "language": "any",
+      "phrases": ["what is this npc", "bro really just", "that was hilarious", "physics broke", "pagal hai kya", "मज़ा आ गया"],
+      "exclusions": ["not funny"],
+      "weight": 0.70,
+      "is_weak": false,
+      "description": "Comedic commentary or reaction cue."
+    },
+    {
+      "rule_id": "gta_surprise_01",
+      "category": "surprise",
+      "language": "any",
+      "phrases": ["no way", "are you kidding me", "how did i survive", "wait what just happened", "bhai yeh kya tha", "क्या हो गया"],
+      "exclusions": ["just kidding", "for example"],
+      "weight": 0.75,
+      "is_weak": false,
+      "description": "Strong surprise or disbelief during commentary."
+    },
+    {
+      "rule_id": "gta_failure_01",
+      "category": "failure_mistake",
+      "language": "any",
+      "phrases": ["mission failed", "wasted", "busted", "totaled the car", "crashed into", "wrong button", "galti ho gayi", "गाड़ी ठुक गई"],
+      "exclusions": ["avoid mission failed", "not wasted"],
+      "weight": 0.76,
+      "is_weak": false,
+      "description": "Verbal callout of a crash, fail, or mistake."
+    },
+    {
+      "rule_id": "gta_achievement_01",
+      "category": "achievement_success",
+      "language": "any",
+      "phrases": ["we escaped", "lost the cops", "heist complete", "clean getaway", "nailed that jump", "clutch", "bach gaye", "जीत गए"],
+      "exclusions": ["never escaped", "if we escaped"],
+      "weight": 0.80,
+      "is_weak": false,
+      "description": "Verbal confirmation of escape, completion, or clutch moment."
+    },
+    {
+      "rule_id": "gta_danger_01",
+      "category": "dangerous_situation",
+      "language": "any",
+      "phrases": ["cops are on us", "police peeche", "five stars", "wanted level", "low health", "run run run", "bhaago", "भागो"],
+      "exclusions": ["in the menu", "settings"],
+      "weight": 0.72,
+      "is_weak": false,
+      "description": "Spoken urgency or high-risk commentary cue."
+    },
+    {
+      "rule_id": "gta_argument_01",
+      "category": "argument_disagreement",
+      "language": "any",
+      "phrases": ["that was your fault", "why did you shoot", "listen to the plan", "you betrayed", "meri galti nahi", "तेरी गलती"],
+      "exclusions": ["not your fault"],
+      "weight": 0.68,
+      "is_weak": false,
+      "description": "Team/co-op disagreement or blame exchange."
+    },
+    {
+      "rule_id": "gta_strong_reaction_01",
+      "category": "strong_verbal_reaction",
+      "language": "any",
+      "phrases": ["oh my god", "holy smoke", "let's go", "are bhai", "arre bhai", "ओ भाई"],
+      "exclusions": ["oh my goodness gracious example"],
+      "weight": 0.42,
+      "is_weak": true,
+      "description": "Weak standalone reaction cue — requires context/corroboration for high score."
+    },
+    {
+      "rule_id": "gta_dialogue_01",
+      "category": "unexpected_dialogue",
+      "language": "any",
+      "phrases": ["did you hear what", "what did he just say", "who wrote that line", "kya bola", "क्या बोला"],
+      "exclusions": ["subtitle test"],
+      "weight": 0.66,
+      "is_weak": false,
+      "description": "Commentator reacting to unusual dialogue."
+    },
+    {
+      "rule_id": "gta_memorable_01",
+      "category": "memorable_commentary",
+      "language": "any",
+      "phrases": ["clip that", "remember this moment", "best moment", "save that replay", "yaad rakhna"],
+      "exclusions": ["don't clip that", "do not clip that"],
+      "weight": 0.78,
+      "is_weak": false,
+      "description": "Explicit creator/commentator callout marking a memorable segment."
+    }
+  ]
+}

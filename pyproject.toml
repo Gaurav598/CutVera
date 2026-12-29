@@ -1,0 +1,38 @@
+[project]
+name = "cutvera"
+version = "0.15.0"
+description = "Local-first AI video clipping and content automation desktop application."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.115.12",
+  "uvicorn==0.34.3",
+  "pydantic==2.11.4",
+  "faster-whisper==1.2.1",
+  "ctranslate2==4.9.5",
+  "onnxruntime==1.32.0",
+  "av==19.1.0",
+  "numpy==2.5.5",
+  "tzdata==2025.2",
+]
+
+[project.optional-dependencies]
+cuda = [
+  "nvidia-cublas-cu12==12.9.2.10; sys_platform == 'win32'",
+  "nvidia-cudnn-cu12==9.29.0.40; sys_platform == 'win32'",
+]
+dev = [
+  "pytest==8.3.5",
+  "httpx==0.28.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "media: tests requiring local portable FFmpeg/FFprobe binaries",
+  "live_model: tests requiring downloaded Whisper models and real local inference",
+  "live_ollama: optional tests requiring a running local Ollama model",
+  "live_render: tests executing real YuNet ONNX, Hindi libass, NVENC, and CPU renders",
+]

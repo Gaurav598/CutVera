@@ -1,0 +1,82 @@
+{
+  "pack_id": "general",
+  "version": "1.0.0",
+  "content_type": "general_commentary_podcast_interview",
+  "description": "Domain-neutral transcript cue pack for podcasts, interviews, commentary, and reaction videos (English, Roman Hinglish, Devanagari).",
+  "limitations": [
+    "Transcript cue matches indicate spoken language patterns only, not verified visual events.",
+    "Cues are configurable rule heuristics and do not guarantee editorial quality or audience response."
+  ],
+  "rules": [
+    {
+      "rule_id": "gen_surprise_01",
+      "category": "surprise",
+      "language": "any",
+      "phrases": ["no way", "are you serious", "what just happened", "i cannot believe", "wait what", "kya baat hai", "sach mein", "क्या हो गया", "यकीन नहीं"],
+      "exclusions": ["for example", "in theory", "just kidding"],
+      "weight": 0.72,
+      "is_weak": false,
+      "description": "Explicit verbal expression of surprise or disbelief."
+    },
+    {
+      "rule_id": "gen_funny_01",
+      "category": "funny_reaction",
+      "language": "any",
+      "phrases": ["that was hilarious", "i am dying", "cracked me up", "so funny", "hasi aa gayi", "bahut funny", "मज़ा आ गया"],
+      "exclusions": ["not funny", "wasn't funny"],
+      "weight": 0.68,
+      "is_weak": false,
+      "description": "Explicit verbal indication of humor."
+    },
+    {
+      "rule_id": "gen_disagreement_01",
+      "category": "argument_disagreement",
+      "language": "any",
+      "phrases": ["i strongly disagree", "that makes no sense", "you are wrong", "hold on let me", "bilkul galat", "गलत बात"],
+      "exclusions": ["nobody disagrees", "not wrong"],
+      "weight": 0.65,
+      "is_weak": false,
+      "description": "Spoken disagreement or debate inflection."
+    },
+    {
+      "rule_id": "gen_achievement_01",
+      "category": "achievement_success",
+      "language": "any",
+      "phrases": ["we finally did it", "first try", "personal best", "finally beat", "kar dikhaya", "जीत गए"],
+      "exclusions": ["if we did it", "never did it"],
+      "weight": 0.75,
+      "is_weak": false,
+      "description": "Verbal milestone or success confirmation."
+    },
+    {
+      "rule_id": "gen_mistake_01",
+      "category": "failure_mistake",
+      "language": "any",
+      "phrases": ["messed up", "big mistake", "that broke", "total disaster", "galti ho gayi", "गलती हो गई"],
+      "exclusions": ["avoid a big mistake", "no mistake"],
+      "weight": 0.62,
+      "is_weak": false,
+      "description": "Explicit acknowledgement of a failure or mistake."
+    },
+    {
+      "rule_id": "gen_weak_emphasis_01",
+      "category": "memorable_commentary",
+      "language": "any",
+      "phrases": ["look at that", "listen to this", "oh my god", "bhai dekho", "bhai", "oh man"],
+      "exclusions": ["as you can look"],
+      "weight": 0.35,
+      "is_weak": true,
+      "description": "Weak standalone emphasis cue — cannot produce a high score without corroboration and context."
+    },
+    {
+      "rule_id": "gen_unexpected_01",
+      "category": "unexpected_event",
+      "language": "any",
+      "phrases": ["out of nowhere", "didn't expect that", "did not expect that", "plot twist", "achanak", "अचानक"],
+      "exclusions": ["expected that"],
+      "weight": 0.70,
+      "is_weak": false,
+      "description": "Spoken reference to an unexpected turn."
+    }
+  ]
+}

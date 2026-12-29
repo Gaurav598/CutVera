@@ -1,0 +1,216 @@
+{
+  "pack_id": "podcast_interview",
+  "version": "1.0.0",
+  "content_type": "podcast_interview_educational",
+  "description": "Domain-neutral conversational structure rule pack for podcasts, interviews, expert discussions, and educational Q&A (English, Roman Hinglish, Devanagari). Not tuned to any specific creator or guest.",
+  "limitations": [
+    "Transcript cues indicate conversational discourse patterns only, not verified editorial quality or viewer retention.",
+    "Calm educational speech produces lower acoustic deltas than gaming; standalone cues without context or corroboration remain bounded.",
+    "Use human review and Phase 10 evaluation datasets before declaring quality gains."
+  ],
+  "rules": [
+    {
+      "rule_id": "pod_counterintuitive_01",
+      "category": "counterintuitive_explanation",
+      "language": "any",
+      "phrases": [
+        "counterintuitive",
+        "the opposite is true",
+        "most people think",
+        "contrary to popular",
+        "you would expect",
+        "actually works the opposite",
+        "ulta hota hai",
+        "उल्टा होता है"
+      ],
+      "exclusions": [
+        "nothing counterintuitive",
+        "not counterintuitive"
+      ],
+      "weight": 0.68,
+      "is_weak": false,
+      "description": "Signals a reversal of common intuition or unexpected causal framing."
+    },
+    {
+      "rule_id": "pod_misconception_01",
+      "category": "misconception_clarification",
+      "language": "any",
+      "phrases": [
+        "common myth",
+        "big misconception",
+        "people misunderstand",
+        "that is a myth",
+        "people get wrong",
+        "not actually true",
+        "galat fehmi",
+        "गलतफहमी"
+      ],
+      "exclusions": [
+        "no misconception"
+      ],
+      "weight": 0.66,
+      "is_weak": false,
+      "description": "Explicit correction or clarification of a widespread misconception."
+    },
+    {
+      "rule_id": "pod_actionable_01",
+      "category": "practical_actionable_advice",
+      "language": "any",
+      "phrases": [
+        "here is what you can do",
+        "what you should do",
+        "the protocol is",
+        "practical takeaway",
+        "step by step",
+        "actionable advice",
+        "first thing in the morning",
+        "simple rule is",
+        "aap ye kar sakte ho",
+        "ये कर सकते हो"
+      ],
+      "exclusions": [
+        "i don't know what you should do",
+        "not medical advice"
+      ],
+      "weight": 0.64,
+      "is_weak": false,
+      "description": "Actionable guidance or concrete recommendation explained in conversation."
+    },
+    {
+      "rule_id": "pod_qa_01",
+      "category": "important_qa",
+      "language": "any",
+      "phrases": [
+        "it's a good question",
+        "that's a great question",
+        "great question",
+        "the real question is",
+        "people always ask",
+        "the answer is that",
+        "bahut accha sawal",
+        "अच्छा सवाल"
+      ],
+      "exclusions": [
+        "not a good question"
+      ],
+      "weight": 0.58,
+      "is_weak": false,
+      "description": "Explicit question framing followed by an explanation or answer."
+    },
+    {
+      "rule_id": "pod_conclusion_01",
+      "category": "strong_conclusion",
+      "language": "any",
+      "phrases": [
+        "the bottom line is",
+        "long and short of this",
+        "the key takeaway",
+        "in summary",
+        "if you remember one thing",
+        "that is the entire point",
+        "simple conclusion",
+        "sahi baat ye hai"
+      ],
+      "exclusions": [
+        "no conclusion yet"
+      ],
+      "weight": 0.62,
+      "is_weak": false,
+      "description": "Distilled takeaway or concluding synthesis of a discussion."
+    },
+    {
+      "rule_id": "pod_memorable_01",
+      "category": "memorable_statement",
+      "language": "any",
+      "phrases": [
+        "changed my life",
+        "changed how i think",
+        "unbreakable mindset",
+        "most important thing",
+        "fundamental principle",
+        "the truth is",
+        "sabse zaroori baat"
+      ],
+      "exclusions": [
+        "nothing changed my life"
+      ],
+      "weight": 0.56,
+      "is_weak": false,
+      "description": "High-salience thesis or memorable principle stated directly."
+    },
+    {
+      "rule_id": "pod_surprising_claim_01",
+      "category": "surprising_factual_claim",
+      "language": "any",
+      "phrases": [
+        "research shows",
+        "studies show",
+        "what's fascinating is",
+        "it turns out",
+        "most people don't realize",
+        "surprising data",
+        "unexpectedly found"
+      ],
+      "exclusions": [
+        "no research shows",
+        "no studies show"
+      ],
+      "weight": 0.52,
+      "is_weak": false,
+      "description": "Factual claim or mechanism introduced as noteworthy in conversation."
+    },
+    {
+      "rule_id": "pod_disagreement_01",
+      "category": "explicit_disagreement",
+      "language": "any",
+      "phrases": [
+        "i strongly disagree",
+        "i have to push back",
+        "that's not quite right",
+        "you are wrong",
+        "on the other hand",
+        "main sehmat nahi"
+      ],
+      "exclusions": [
+        "nobody disagrees"
+      ],
+      "weight": 0.65,
+      "is_weak": false,
+      "description": "Explicit pushback or contrasting perspective."
+    },
+    {
+      "rule_id": "pod_context_01",
+      "category": "important_contextual_explanation",
+      "language": "any",
+      "phrases": [
+        "the reason why",
+        "here's the problem",
+        "let me explain why",
+        "what actually happens",
+        "the broader theme",
+        "iska matlab ye hai"
+      ],
+      "exclusions": [
+        "never mind the reason"
+      ],
+      "weight": 0.42,
+      "is_weak": true,
+      "description": "Weak standalone explanatory setup — requires corroboration or context to score above weak tier."
+    },
+    {
+      "rule_id": "pod_transition_01",
+      "category": "conceptual_transition",
+      "language": "any",
+      "phrases": [
+        "let's zoom out",
+        "here is the shift",
+        "moving to the next point",
+        "the deeper question is"
+      ],
+      "exclusions": [],
+      "weight": 0.36,
+      "is_weak": true,
+      "description": "Weak standalone topic-pivot cue — cannot produce a high score alone."
+    }
+  ]
+}

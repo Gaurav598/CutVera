@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cv-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22252d"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <linearGradient id="cv-indigo" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9aa8ff"/>
+      <stop offset="100%" stop-color="#6b7dff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#cv-bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <path d="M16 25.5L32 15.8L36.2 18.4L22.5 32.1L16 36.2V25.5Z" fill="#eef0f6"/>
+  <path d="M37.9 19.4L47.8 25.3L42.2 28.7L34.3 24.0L37.9 19.4Z" fill="url(#cv-indigo)"/>
+  <path d="M16 38.6L23.5 34.0L24.0 37.8L26.5 40.2L21.8 43.2L16 39.7V38.6Z" fill="url(#cv-indigo)"/>
+  <path d="M23.8 44.3L32 49.0L47.8 39.5L41.8 35.9L32 41.8L27.9 39.3L23.8 44.3Z" fill="#eef0f6"/>
+  <path d="M28.6 25.2L39.6 32L28.6 38.8V25.2Z" fill="#eef0f6"/>
+</svg>
